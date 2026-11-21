@@ -1,0 +1,35 @@
+/* css/estilo.css — ajustes simples por cima do Bootstrap */
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu,
+.menu a {
+    color: #fff;
+}
+
+.menu a {
+    text-decoration: none;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* caixas centralizadas (login, cadastro, formulários e comprovante) */
+.caixa-login {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.caixa-form,
+.caixa-comprovante {
+    max-width: 680px;
+}
+
+.caixa-comprovante {
+    margin: 0 auto;
+}
