@@ -1,0 +1,15 @@
+# EXTRA: URLs amigáveis (precisa do mod_rewrite ligado no Apache).
+# Sem este arquivo o sistema continua funcionando por index.php?acao=...
+#
+#   /admin             ->  index.php?acao=admin
+#   /admin/form?id=3   ->  index.php?acao=admin_form&id=3
+#   /visitas/agendar   ->  index.php?acao=visitas_agendar
+#
+# Uma palavra vira a ação; duas palavras viram "palavra1_palavra2".
+# Arquivos com ponto (css/estilo.css, index.php) não entram na regra.
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^([a-z]+)/?$ index.php?acao=$1 [QSA,L]
+    RewriteRule ^([a-z]+)/([a-z]+)/?$ index.php?acao=$1_$2 [QSA,L]
+</IfModule>

@@ -1,0 +1,2 @@
+# Bloqueia o acesso direto pela URL: todo pedido passa pelo index.php.
+Require all denied
