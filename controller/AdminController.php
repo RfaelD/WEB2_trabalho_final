@@ -4,7 +4,7 @@
 
 class AdminController extends Controller
 {
-    // GET ?acao=admin — lista todos os imóveis (READ)
+    // GET ?acao=admin lista todos os imóveis (READ)
     public function listar(): void
     {
         $this->exigirPerfil('admin');
