@@ -30,9 +30,3 @@ Integrantes: Matheus Felipe Anjos Santana, Rafael Diniz Lacerda e Richard Gabrie
 | Administrador | admin@quadrivago.com | admin123 |
 | Cliente | maria@email.com | cliente123 |
 | Cliente | joao@email.com | cliente123 |
-
-## Extra: URLs amigáveis
-
-O `.htaccess` da raiz faz `/admin` virar `index.php?acao=admin`. Sem ele, tudo funciona por `index.php?acao=...`.
-
-Para ativar o `mod_rewrite` no XAMPP: em `C:\xampp\apache\conf\httpd.conf`, tire o `#` da linha `LoadModule rewrite_module modules/mod_rewrite.so`, confira `AllowOverride All` no bloco do `htdocs` e reinicie o Apache. No MAMP ele já vem ligado.
