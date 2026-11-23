@@ -1,5 +1,5 @@
 <?php
-// controller/ImovelController.php — telas públicas: catálogo e detalhes.
+// controller/ImovelController.php telas públicas: catálogo e detalhes.
 
 class ImovelController extends Controller
 {

@@ -1,5 +1,5 @@
 <?php
-// model/UsuarioModel.php — SQL e regras da tabela usuarios.
+// model/UsuarioModel.php SQL e regras da tabela usuarios.
 
 class UsuarioModel extends Model
 {

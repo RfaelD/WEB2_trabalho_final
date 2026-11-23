@@ -1,10 +1,10 @@
 <?php
-// controller/VisitaController.php — solicitações do cliente (visitas).
+// controller/VisitaController.php solicitações do cliente (visitas).
 // Todas as ações exigem perfil cliente, e o dono vem SEMPRE da sessão.
 
 class VisitaController extends Controller
 {
-    // POST ?acao=visitas_agendar — cria uma visita
+    // POST ?acao=visitas_agendar cria uma visita
     public function agendar(): void
     {
         $this->exigirPerfil('cliente');
@@ -34,7 +34,7 @@ class VisitaController extends Controller
         $this->redirecionar('visitas_resultado', ['protocolo' => $protocolo]);
     }
 
-    // GET ?acao=visitas_resultado&protocolo=... — comprovante da visita
+    // GET ?acao=visitas_resultado&protocolo=... comprovante da visita
     public function resultado(): void
     {
         $this->exigirPerfil('cliente');
@@ -50,7 +50,7 @@ class VisitaController extends Controller
         $this->render('resultado', ['visita' => $visita]);
     }
 
-    // GET ?acao=visitas — minhas solicitações
+    // GET ?acao=visitas minhas solicitações
     public function minhas(): void
     {
         $this->exigirPerfil('cliente');
@@ -61,7 +61,7 @@ class VisitaController extends Controller
         ]);
     }
 
-    // POST ?acao=visitas_cancelar — cancela uma visita do próprio cliente
+    // POST ?acao=visitas_cancelar cancela uma visita do próprio cliente
     public function cancelar(): void
     {
         $this->exigirPerfil('cliente');

@@ -41,7 +41,7 @@ class AdminController extends Controller
         ]);
     }
 
-    // POST ?acao=admin_salvar — cadastra (sem id) ou edita (com id)
+    // POST ?acao=admin_salvar cadastra (sem id) ou edita (com id)
     public function salvar(): void
     {
         $this->exigirPerfil('admin');
@@ -79,7 +79,7 @@ class AdminController extends Controller
         $this->redirecionar('admin');
     }
 
-    // POST ?acao=admin_excluir — exclui um imóvel
+    // POST ?acao=admin_excluir exclui um imóvel
     public function excluir(): void
     {
         $this->exigirPerfil('admin');

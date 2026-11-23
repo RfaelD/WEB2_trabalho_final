@@ -1,5 +1,5 @@
 <?php
-// model/VisitaModel.php — SQL e regras da tabela visitas (as solicitações).
+// model/VisitaModel.php SQL e regras da tabela visitas (as solicitações).
 // O id do usuário sempre chega por parâmetro, vindo do controller.
 
 class VisitaModel extends Model

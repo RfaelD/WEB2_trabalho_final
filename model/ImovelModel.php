@@ -1,5 +1,5 @@
 <?php
-// model/ImovelModel.php — SQL e regras da tabela imoveis.
+// model/ImovelModel.php SQL e regras da tabela imoveis.
 
 class ImovelModel extends Model
 {
