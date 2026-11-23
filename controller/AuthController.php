@@ -1,9 +1,9 @@
 <?php
-// controller/AuthController.php — login, cadastro e logout.
+// controller/AuthController.php login, cadastro e logout.
 
 class AuthController extends Controller
 {
-    // GET ?acao=login — mostra o formulário de login
+    // GET ?acao=login mostra o formulário de login
     public function login(): void
     {
         $this->mandarLogadoParaInicio();
@@ -11,7 +11,7 @@ class AuthController extends Controller
         $this->render('login', ['email' => $digitado['email'] ?? '']);
     }
 
-    // POST ?acao=autenticar — confere e-mail e senha
+    // POST ?acao=autenticar confere e-mail e senha
     public function autenticar(): void
     {
         $this->exigirPost();
@@ -36,7 +36,7 @@ class AuthController extends Controller
         $this->mandarLogadoParaInicio();
     }
 
-    // GET ?acao=cadastro — mostra o formulário de cadastro
+    // GET ?acao=cadastro mostra o formulário de cadastro
     public function cadastro(): void
     {
         $this->mandarLogadoParaInicio();
@@ -47,7 +47,7 @@ class AuthController extends Controller
         ]);
     }
 
-    // POST ?acao=cadastrar — cria a conta (sempre como cliente)
+    // POST ?acao=cadastrar cria a conta (sempre como cliente)
     public function cadastrar(): void
     {
         $this->exigirPost();
@@ -70,7 +70,7 @@ class AuthController extends Controller
         $this->redirecionar('login');
     }
 
-    // GET ?acao=logout — sai da conta
+    // GET ?acao=logout sai da conta
     public function logout(): void
     {
         $_SESSION = [];               // apaga usuario_id, nome e perfil
