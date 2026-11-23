@@ -1,5 +1,5 @@
 <?php
-// controller/AdminController.php — CRUD de imóveis do administrador.
+// controller/AdminController.php CRUD de imóveis do administrador.
 // Todas as ações começam com exigirPerfil('admin').
 
 class AdminController extends Controller
